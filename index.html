@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>关于举办摄影大赛研讨会</title>
+    <style>
+        body{
+            background-color: rgb(242, 247, 252);
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: rgb(255, 255, 255);
+            box-shadow: 0 5px 10px rgba(0,0,0,0.5);
+        }
+        .form_one{
+            background-color: rgb(232, 245, 255);
+            border-radius: 5px;
+            padding: 10px;
+            width: 100%;
+            max-width: 750px;
+        }
+        .form_two{
+            background-color: rgba(235, 254, 227, 0.856);
+            border-radius: 5px;
+            padding: 10px;
+            width: 100%;
+            max-width: 750px;
+        }
+        .form_three{
+            background-color: rgb(254, 255, 216);
+            border-radius: 5px;
+            padding: 10px;
+            width: 100%;
+            max-width: 750px;
+        }
+        .content {
+            text-align: left;
+        }
+        h1{
+            text-align: center;
+            font-size: 40px;
+            color: rgb(0, 140, 255);
+        }
+        .example-image {
+            max-width: 90%;
+            border-radius: 5px;
+            margin-bottom: 8px;
+        }
+        .organizers {
+            margin-bottom: 20px;
+        }
+        .organizer {
+            display: inline-block;
+            text-align: center;
+            margin-right: 20px;
+            margin-bottom: 20px;
+        }
+        .organizer img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            margin-bottom: 10px;
+        }
+        .organizer-name {
+            font-weight: bold;
+        }
+        .countdown{
+            text-align: center;
+            font-size: 25px;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <audio controls>
+        <source src="/fishBaby/自然.mp3" type="audio/mpeg">
+    </audio>
+    <div id="pageOne">
+    <h1 style="font-family: KaiTi;">“自然—生灵”摄影大赛研讨会</h1>
+    <center>
+        <img id="image" class="example-image" src="/fishBaby/1.jpg">
+        <p><i>（点击图片即可欣赏其他示例作品）</i></p>
+    </center>
+    <center>
+    <div class="form_one">
+        <p class="content" style="font-size: 18px"><b>会议重点内容：</b></p>
+        <p class="content">1.活动宣传形式：</p>
+        <p class="content">&nbsp;&nbsp;线上宣传：投放<u><a href="https://www.douyin.com/?recommend=1">抖音</a>、<a href="https://www.xiaohongshu.com/explore">小红书</a>、<a href="https://weibo.com/">微博</a></u>等网络平台 （主要宣传方式）&nbsp;&nbsp;<i>（点击即可跳转至相应网站）</i></p>
+        <p class="content">&nbsp;&nbsp;线下宣传：例如到各大高校或者摄影聚集地摆摊</p>
+        <p class="content">2.征集作品面向人群：全体</p>
+        <p class="content">3.参赛作品征集方式：</p>
+        <p class="content">&nbsp;&nbsp;进入官网主页找到参赛入口投稿</p>
+        <p class="content">&nbsp;&nbsp;投递邮箱：7982605443@qq.com</p>
+        <p class="content">4.参赛结果通知时间及方式：</p>
+        <p class="content">&nbsp;&nbsp;参赛结果将于<b>投稿截止日期后一个月</b>公布</p>
+        <p class="content">&nbsp;&nbsp;参赛结果将于<b>“爱好摄影”公众号</b>公布，同时进行<b>短信通知</b></p>
+    </div>
+    </center>
+    <h3>&nbsp;&nbsp;<u>投稿要求：</u></h3>
+    <center>
+    <div class="form_two">
+        <p class="content">1.必须投递与主题<b>“自然—生灵”</b>相关的摄影作品</p>
+        <p class="content">2.投递作品要求<b>原创</b></p>
+        <p class="content">3.可以是图片或者视频作品</p>
+        <p class="content">4.投递时请务必填写好个人信息，包括<b>称呼（不要求真实姓名）、联系方式</b></p>
+    </div>
+    </center>
+    <h3>&nbsp;&nbsp;组织者信息：</h3>
+    <center>
+    <div class="form_three">
+    <p></p>
+    <br>
+    <div class="organizers">
+        <div class="organizer">
+          <img src="/fishBaby/zu2.jpg">
+          <div class="organizer-name"><button onclick="goToSecondPage()">Alpaca</button></div>
+        </div>
+        <div class="organizer">
+          <img src="/fishBaby/zu1.jpg">
+          <div class="organizer-name"><button onclick="goToThirdPage()">Hedgehog</button></div>
+        </div>
+        <div class="organizer">
+          <img src="/fishBaby/zu3.jpg">
+          <div class="organizer-name"><button onclick="goToForthPage()">Dinosaur</button></div>
+        </div>
+        <div class="organizer">
+          <img src="/fishBaby/zu4.jpg">
+          <div class="organizer-name"><button onclick="goToFifthPage()">Cat</button></div>
+        </div>
+    </div>
+    <p></p>
+    <br>
+    <div class="organizers">
+        <div class="organizer">
+          <img src="/fishBaby/zu5.jpg">
+          <div class="organizer-name"><button onclick="goToSixthPage()">Shark</button></div>
+        </div>
+        <div class="organizer">
+          <img src="/fishBaby/zu6.jpg">
+          <div class="organizer-name"><button onclick="goToSeventhPage()">Pig</button></div>
+        </div>
+        <div class="organizer">
+          <img src="/fishBaby/zu7.jpg">
+          <div class="organizer-name"><button onclick="goToEighthPage()">Goat</button></div>
+        </div>
+        <div class="organizer">
+          <img src="/fishBaby/zu8.jpg">
+          <div class="organizer-name"><button onclick="goToNinthPage()">Rhinoceros</button></div>
+        </div>
+        <p>（点击按钮了解以上组织者）</p>
+    </div>
+    </div>
+    </center>
+    <br>
+    <p></p>
+    <div class="countdown" id="countdown">报名截止倒计时: XX 天 XX 时 XX 分 XX 秒</div>
+    <br>
+    <p></p>
+    <div class="four">
+        <p>更多详细信息请关注官网：<a href="/fishBaby/CVC摄影协会官网.html">https://www.takephotos.com</a></p>
+    </div>
+    </div>
+
+    <div id="pageTwo" style="display:none;">
+        <center><img class="example-image" src="/fishBaby/zu2.jpg"></center>
+        <h1>Alpaca</h1>
+        <p><b>个人简介：</b>Alpaca，出生于1997年3月1日，是CVC摄影协会核心成员之一，对协会的外联工作作出了卓越贡献。</p>
+        <p><b>个人经历：</b>参与过多次协会活动，并为协会争取了众多外界资源，为协会发展提供强大支撑。</p>
+        <p><b>所获奖彰：</b>CVC最佳援助奖、全国心理比赛一等奖、CGC最佳表演奖等</p>
+        <p></p>
+        <br>
+        <button onclick="goToFirstPage()">返回首页</button>
+    </div>
+
+    <div id="pageThree" style="display:none;">
+        <center><img class="example-image" src="/fishBaby/zu1.jpg"></center>
+        <h1>Hedgehog</h1>
+        <p><b>个人简介：</b>Hedgehog，出生于1998年11月7日，CVC摄影协会现任会长，对协会的摄影工作作出了卓越贡献。</p>
+        <p><b>个人经历：</b>参与过多次协会活动，并为协会提供了大量优秀的摄影作品，同时承担每届摄影大赛的主要策划工作。</p>
+        <p><b>所获奖彰：</b>CVC最佳摄影师奖、全国摄影大赛一等奖、CGC最佳幕后奖等</p>
+        <p></p>
+        <br>
+        <button onclick="goToFirstPage()">返回首页</button>
+    </div>
+
+    <div id="pageFour" style="display:none;">
+        <center><img class="example-image" src="/fishBaby/zu3.jpg"></center>
+        <h1>Dinosaur</h1>
+        <p><b>个人简介：</b>Dinosaur，出生于1998年8月28日，是CVC摄影协会核心成员之一，对协会的宣传工作作出了卓越贡献。</p>
+        <p><b>个人经历：</b>参与过多次协会活动，并对协会所主办的活动进行宣传，为协会进入大众视野提供途径。</p>
+        <p><b>所获奖彰：</b>CVC最佳设计奖、全国创新设计比赛一等奖、CGC最佳推广奖等</p>
+        <p></p>
+        <br>
+        <button onclick="goToFirstPage()">返回首页</button>
+    </div>
+
+    <div id="pageFive" style="display:none;">
+        <center><img class="example-image" src="/fishBaby/zu4.jpg"></center>
+        <h1>Cat</h1>
+        <p><b>个人简介：</b>Cat，出生于1998年9月6日，是CVC摄影协会核心成员之一，对协会的统筹工作作出了卓越贡献。</p>
+        <p><b>个人经历：</b>参与过多次协会活动，整合协会资源，完善活动流程，为协会活动的正常举办保驾护航。</p>
+        <p><b>所获奖彰：</b>CVC最佳整合奖、全国效率大赛一等奖、CGC最佳思维奖等</p>
+        <p></p>
+        <br>
+        <button onclick="goToFirstPage()">返回首页</button>
+    </div>
+
+    <div id="pageSix" style="display:none;">
+        <center><img class="example-image" src="/fishBaby/zu5.jpg"></center>
+        <h1>Shark</h1>
+        <p><b>个人简介：</b>Shark，出生于1998年8月4日，是CVC摄影协会核心成员之一，对协会的音乐创作工作作出了卓越贡献。</p>
+        <p><b>个人经历：</b>参与过多次协会活动，并多次为协会活动创作活动主题曲，为协会吸引了一大批同时热爱摄影和音乐的人才。</p>
+        <p><b>所获奖彰：</b>CVC最佳创作人奖、全球华语音乐比赛一等奖、CGC最佳人才奖等</p>
+        <p></p>
+        <br>
+        <button onclick="goToFirstPage()">返回首页</button>
+    </div>
+
+    <div id="pageSeven" style="display:none;">
+        <center><img class="example-image" src="/fishBaby/zu6.jpg"></center>
+        <h1>Pig</h1>
+        <p><b>个人简介：</b>Pig，出生于1997年12月13日，是CVC摄影协会核心成员之一，对协会的外联工作作出了卓越贡献。</p>
+        <p><b>个人经历：</b>参与过多次协会活动，并向社团引进了大量的品牌支持，为协会的口碑作出了突出的成绩。</p>
+        <p><b>所获奖彰：</b>CVC最佳沟通奖、全国口才比赛一等奖、CGC最佳全能奖等</p>
+        <p></p>
+        <br>
+        <button onclick="goToFirstPage()">返回首页</button>
+    </div>
+
+    <div id="pageEight" style="display:none;">
+        <center><img class="example-image" src="/fishBaby/zu7.jpg"></center>
+        <h1>Goat</h1>
+        <p><b>个人简介：</b>Goat，出生于1998年6月3日，是CVC摄影协会核心成员之一，对协会的统筹工作作出了卓越贡献。</p>
+        <p><b>个人经历：</b>参与过多次协会活动，多次整理总结活动内容，为协会长期举办活动积累案例和经验。</p>
+        <p><b>所获奖彰：</b>CVC最佳活动奖、全国资料大赛一等奖、CGC最佳人际奖等</p>
+        <p></p>
+        <br>
+        <button onclick="goToFirstPage()">返回首页</button>
+    </div>
+
+    <div id="pageNine" style="display:none;">
+        <center><img class="example-image" src="/fishBaby/zu8.jpg"></center>
+        <h1>Rhinoceros</h1>
+        <p><b>个人简介：</b>Rhinoceros，出生于1998年3月17日，是CVC摄影协会核心成员之一，对协会的外联工作作出了卓越贡献。</p>
+        <p><b>个人经历：</b>参与过多次协会活动，并积极参与协会同外界的沟通合作工作，掌握多门语言推动协会的国际化发展和全球化交流。</p>
+        <p><b>所获奖彰：</b>CVC最佳口语奖、全国语言表达大赛一等奖、CGC最佳语言奖等</p>
+        <p></p>
+        <br>
+        <button onclick="goToFirstPage()">返回首页</button>
+    </div>
+
+    <script>
+        var countDownDate=new Date("May 15,2024 00:00:00").getTime();
+        var x=setInterval(function() {
+            var now = new Date().getTime();
+            var distance = countDownDate - now; 
+            var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+            document.getElementById("countdown").innerHTML="报名截止倒计时: " + days + " 天 " + hours + " 时 " + minutes + " 分 " + seconds + " 秒 ";
+            if (distance < 0) {
+                clearInterval(x);
+                document.getElementById("countdown").innerHTML="活动报名已结束，欢迎您的下次参与";
+            }
+        }, 1000);
+    </script>
+
+    <script>
+        var image = document.getElementById("image");
+        var imageCount=1;  
+        image.addEventListener("click", function() 
+        {
+            imageCount++;
+            if (imageCount > 9) 
+            { 
+                imageCount = 1;
+            }
+        if(imageCount === 1) 
+        {
+            image.src="/fishBaby/1.jpg";
+        } 
+        else if (imageCount === 2) 
+        {
+            image.src = "/fishBaby/2.jpg";
+        } 
+        else if (imageCount === 3) 
+        {
+            image.src = "/fishBaby/3.jpg";
+        }
+        else if (imageCount === 4) 
+        {
+            image.src = "/fishBaby/4.jpg";
+        }
+        else if (imageCount === 5) 
+        {
+            image.src = "/fishBaby/5.jpg";
+        }
+        else if (imageCount === 6) 
+        {
+            image.src = "/fishBaby/6.jpg";
+        }
+        else if (imageCount === 7) 
+        {
+            image.src = "/fishBaby/7.jpg";
+        }
+        else if (imageCount === 8) 
+        {
+            image.src = "/fishBaby/8.jpg";
+        }
+        else if (imageCount === 9) 
+        {
+            image.src = "/fishBaby/9.jpg";
+        }
+  });
+    </script>
+
+<script>
+    const pageOne=document.getElementById('pageOne');
+    const pageTwo=document.getElementById('pageTwo');
+    const pageThree=document.getElementById('pageThree');
+    const pageFour=document.getElementById('pageFour');
+    const pageFive=document.getElementById('pageFive');
+    const pageSix=document.getElementById('pageSix');
+    const pageSeven=document.getElementById('pageSeven');
+    const pageEight=document.getElementById('pageEight');
+    const pageNine=document.getElementById('pageNine');
+
+    function goToFirstPage() 
+    {
+      pageOne.style.display = 'block';
+      pageTwo.style.display = 'none';
+      pageThree.style.display = 'none';
+      pageFour.style.display = 'none';    
+      pageFive.style.display = 'none'; 
+      pageSix.style.display = 'none'; 
+      pageSeven.style.display = 'none'; 
+      pageEight.style.display = 'none'; 
+      pageNine.style.display = 'none'; 
+    }
+
+    function goToSecondPage() 
+    {
+        pageOne.style.display = 'none';
+        pageTwo.style.display = 'block';
+        pageThree.style.display = 'none';   
+        pageFour.style.display = 'none';    
+        pageFive.style.display = 'none';  
+        pageSix.style.display = 'none'; 
+        pageSeven.style.display = 'none'; 
+        pageEight.style.display = 'none'; 
+        pageNine.style.display = 'none';   
+    }
+
+    function goToThirdPage() 
+    {
+      pageOne.style.display = 'none';
+      pageTwo.style.display = 'none';
+      pageThree.style.display = 'block';
+      pageFour.style.display = 'none';    
+      pageFive.style.display = 'none'; 
+      pageSix.style.display = 'none'; 
+      pageSeven.style.display = 'none'; 
+      pageEight.style.display = 'none'; 
+      pageNine.style.display = 'none'; 
+    }
+
+    function goToForthPage() 
+    {
+      pageOne.style.display = 'none';
+      pageTwo.style.display = 'none';
+      pageThree.style.display = 'none';
+      pageFour.style.display = 'block';    
+      pageFive.style.display = 'none'; 
+      pageSix.style.display = 'none'; 
+      pageSeven.style.display = 'none'; 
+      pageEight.style.display = 'none'; 
+      pageNine.style.display = 'none'; 
+    }
+
+    function goToFifthPage() 
+    {
+      pageOne.style.display = 'none';
+      pageTwo.style.display = 'none';
+      pageThree.style.display = 'none';
+      pageFour.style.display = 'none';    
+      pageFive.style.display = 'block'; 
+      pageSix.style.display = 'none'; 
+      pageSeven.style.display = 'none'; 
+      pageEight.style.display = 'none'; 
+      pageNine.style.display = 'none'; 
+    }
+
+    function goToSixthPage() 
+    {
+      pageOne.style.display = 'none';
+      pageTwo.style.display = 'none';
+      pageThree.style.display = 'none';
+      pageFour.style.display = 'none';    
+      pageFive.style.display = 'none'; 
+      pageSix.style.display = 'block'; 
+      pageSeven.style.display = 'none'; 
+      pageEight.style.display = 'none'; 
+      pageNine.style.display = 'none'; 
+    }
+
+    function goToSeventhPage() 
+    {
+      pageOne.style.display = 'none';
+      pageTwo.style.display = 'none';
+      pageThree.style.display = 'none';
+      pageFour.style.display = 'none';    
+      pageFive.style.display = 'none'; 
+      pageSix.style.display = 'none'; 
+      pageSeven.style.display = 'block'; 
+      pageEight.style.display = 'none'; 
+      pageNine.style.display = 'none'; 
+    }
+
+    function goToEighthPage() 
+    {
+      pageOne.style.display = 'none';
+      pageTwo.style.display = 'none';
+      pageThree.style.display = 'none';
+      pageFour.style.display = 'none';    
+      pageFive.style.display = 'none'; 
+      pageSix.style.display = 'none'; 
+      pageSeven.style.display = 'none'; 
+      pageEight.style.display = 'block'; 
+      pageNine.style.display = 'none'; 
+    }
+
+    function goToNinthPage() 
+    {
+      pageOne.style.display = 'none';
+      pageTwo.style.display = 'none';
+      pageThree.style.display = 'none';
+      pageFour.style.display = 'none';    
+      pageFive.style.display = 'none'; 
+      pageSix.style.display = 'none'; 
+      pageSeven.style.display = 'none'; 
+      pageEight.style.display = 'none'; 
+      pageNine.style.display = 'block'; 
+    }
+  </script>
+</div>
+</body>
+</html>
